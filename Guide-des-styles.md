@@ -9,4 +9,4 @@
 
 * Ajouter un espace insécable &nbsp; un espace qui ne peut pas être coupé, qui garde ce qui l'entoure collé. Exemple: `70&nbsp;kms`
 
-Voir pour mettre un lintr ou formatR?
+Note: Voir pour mettre un `lintr` ou `formatR`?
