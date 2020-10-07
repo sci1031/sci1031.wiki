@@ -24,10 +24,12 @@ dans le [module 2][Modèles de données spatiales]`.
 * Ajouter un espace insécable `&nbsp;` un espace qui ne peut pas être coupé, qui garde ce qui l'entoure collé. Exemple: `70&nbsp;km`
 
 
-## Vocabulaire 
+## Vocabulaire et style linguistique  
 
+* Préférer le "nous" au "on".
 * paramètre ou argument pour les paramètres d'une fonction?
 * libraire ou package ou paquet ?
+
 
 
 ## Style de code 
